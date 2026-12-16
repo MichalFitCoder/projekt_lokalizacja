@@ -1,0 +1,12 @@
+{
+  "detector_unchanged": true,
+  "keypoint_branch_updated": true,
+  "detector_sha256": "3d9167b3194d2df36a20bd2799820fd3f418371e1c0130be24b1f3615ebf95b3",
+  "epochs_completed": 25,
+  "early_stopped": false,
+  "stop_reason": "epoch_limit",
+  "best_epoch": 22,
+  "best_score": 2.1090605877463453,
+  "monitor": "total",
+  "patience": 0
+}

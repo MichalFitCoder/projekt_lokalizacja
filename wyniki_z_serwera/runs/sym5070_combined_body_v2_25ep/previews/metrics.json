@@ -1,0 +1,11 @@
+{
+  "images": 100,
+  "gt_vehicles": 541,
+  "matched_vehicles": 299,
+  "detection_recall_on_eligible_gt": 0.5526802218114603,
+  "matching": "class-aware greedy IoU >= 0.5; detection confidence >= 0.25",
+  "mean_corner_error_px": 17.382545169538385,
+  "median_corner_error_px": 7.851064769801933,
+  "mean_corner_error_bbox_diagonal": 0.0785724531076834,
+  "note": "Point error is evaluated only for matched eligible GT vehicles, with fixed corner order."
+}

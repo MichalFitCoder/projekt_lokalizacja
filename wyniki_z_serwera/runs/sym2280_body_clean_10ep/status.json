@@ -1,0 +1,26 @@
+{
+  "epoch": 10,
+  "train": {
+    "box_loss": 0.0,
+    "pose_loss": 0.5055570374589963,
+    "kobj_loss": 0.0,
+    "cls_loss": 0.0,
+    "l1_loss": 0.0,
+    "rle_loss": 2.5724253599192712
+  },
+  "val": {
+    "box_loss": 0.0,
+    "pose_loss": 0.6664799261375292,
+    "kobj_loss": 0.0,
+    "cls_loss": 0.0,
+    "l1_loss": 0.0,
+    "rle_loss": 2.816972382675261
+  },
+  "detector_unchanged": true,
+  "monitor": "total",
+  "score": 3.48345230881279,
+  "best_score": 3.48345230881279,
+  "best_epoch": 10,
+  "epochs_without_improvement": 0,
+  "seconds": 129.4243126027286
+}
